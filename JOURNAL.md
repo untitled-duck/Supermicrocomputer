@@ -8,6 +8,6 @@ total_time: "TBD"
 
 ## December 6, 2026: Journal entry 1º 
 
+teststestest
 
-
-**Total time spent: TBD**
+**Total time spent: 1h**
