@@ -6,9 +6,9 @@ created_at: "06-12-2026"
 total_time: "TBD"
 ---
 
-## December 6, 2026: Journal entry 1º 
+# December 6, 2026: Journal entry 1º 
 
-# Pinning things down
+## Pinning things down
 Before starting anything I wanted to make a rough design of the project and parts I'll need.
 I made this diagram to show the structure
 ![image](https://cdn.hackclub.com/01a24c0d-1284-7db2-ae8f-0c6e4b1eac9f/paste-1796572254190.png)
@@ -19,9 +19,15 @@ I made this diagram to show the structure
 - The pico then gathers the results and sends an interrupt to the ESP32
 - The ESP32 gathers and processes the results
 
-# Microcontrollers
+## Microcontrollers
 I went with each microcontroller for a reason
 - The ESP32 is the most powerful one that I have on hand and is widely supported
 - I already have multiple pi picos and they are widely supported
 - For the workers I went with the ATtiny1614 because they are pretty much the best option of the tinyAVR series that supports SPI and are under 1€(I expect around 10-25 workers per unit and 2-5 units so price is important), I found useful the [Wikipedia page that classifies each chips capabilties](https://en.wikipedia.org/wiki/ATtiny_microcontroller_comparison_chart). I went with the TinyAVR series because they are widely supported and have non BGA options (i don't have the equipment ot work with BGA)
 **Total time spent: 0.75h**
+
+
+# December 10, 2026: Journal entry 2º 
+Since until my aliexpress package arrives I can't really start coding I started designing the human readable language and thinking how am i going to fit everithing the worker needs into 2KB of SARAM
+Not much to say, Taskcode is assembly-like and quite simple, hopefully tomorrow i will have more time to finish the language and start the translator
+**Total time spent: 0.6h**
