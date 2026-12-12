@@ -34,3 +34,4 @@ Not much to say, Taskcode is assembly-like and quite simple, hopefully tomorrow 
 # December 10, 2026: Journal entry 3º
 Finished more or less the language and started with the bytecode. Not that many changes but I have learnt much more about the attiny1614 and the avr-libc.
 Now I have planned out in my head much better how the interpreter is going to work, if my package takes too much to arrive I might start writing out the structure of the interpreter in C.
+**Total time spent: 2h**
